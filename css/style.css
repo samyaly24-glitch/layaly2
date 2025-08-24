@@ -1,0 +1,241 @@
+html {
+    direction:rtl;
+    font-size:20px;
+}
+body{
+        font-family: 'Cairo', sans-serif;
+
+}
+
+.allbox{
+    
+    margin-top: 40px;
+    padding-bottom: 20px;
+    padding-top: 20px; 
+}
+
+.row button{
+    margin-top: 40px;
+    padding-bottom: 20px;
+    padding-top: 20px;  
+    width: 200px;
+    height: 100px;
+    font-size: 25px;
+}
+
+.modal-content button{
+    margin-top: auto;
+    width: 150px;
+    height: auto;
+    font-size: 20px;
+    
+    
+}
+
+.input-group .form-control{
+    
+        height: 50px;
+        font-size: 30px;
+}
+
+label {
+    font-size: 20px;
+}
+
+
+
+.modal-title{
+    
+    margin: 16px;
+}
+
+
+
+/* ------------------- login ---------------------------------- */
+
+.input-group-addon:first-child{
+    
+        border-left: 0;
+        border-right:1px solid #ccc;
+        border-top-right-radius: 4px;
+        border-bottom-right-radius: 4px;
+        border-top-left-radius: 0 ;
+        border-bottom-left-radius: 0 ;
+}
+
+
+h1, .h1 { 
+
+    color: #337ab7;
+    font-size: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    
+}
+
+
+.input-group-addon, .input-group-btn{
+    margin-right: 30%
+}
+
+.btn-block{
+    
+    width: 35%;
+    margin-right: 30%;
+    display: inline-block;
+}
+
+.login button{
+    
+    font-size: 30px;
+}
+
+/* ------------------- navbar ---------------------------------- */
+
+.navbar {
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+.logo {
+        line-height: 52px;
+
+}
+
+/**************************************** back *****************************************/
+
+.back button {
+  position: fixed;
+  left: 3%;
+  bottom: 25px;
+  padding: 20px;
+  cursor: pointer;
+  width: auto;
+  height: auto;
+  font-size: 15px;
+    font-weight: bold;
+}
+/**************************************** form *****************************************/
+
+.form {
+    padding: 10px 10px ; 
+    margin-top: 70px;
+    border: 1px solid #eee;
+    margin-right: 45px;
+    margin-left: 45px;
+}
+
+
+
+.form .form-control{
+    
+    width: 21%;
+    display: inline-block;
+    height: 40px;
+}
+.form-control{
+    
+ height: 50px;   
+    
+}
+
+
+
+.form  .numbertype {
+        width: 10%;
+
+}
+
+.form .num2{
+    width:35%;
+}
+.form .select{
+    
+width: 100%;
+}
+
+.box5 a{
+    
+font-size: 20px;
+padding-top: 20px;
+margin-top: 10px;
+margin-bottom: 10px;
+}
+
+.select div { display: none;}
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+}
+
+td, th {
+    border: 1px solid #dddddd;
+    padding: 8px;
+    width: 140px;
+    
+}
+
+.toptable{
+    font-weight: bold;
+    color: #1178d1;
+    width: auto
+}
+.toptable input {
+
+    width: 120px;
+}
+
+.submitok button{
+      display: inline-block;
+      cursor: pointer;
+      width: 150px;
+      height:100px;
+      font-size: 25px;
+      font-weight: bold;
+    
+    
+}
+
+.submitok2 button{
+    
+      position: fixed;
+      top: 41%;
+      left: 15%;
+      padding: 20px;
+      cursor: pointer;
+      width: 150px;
+      height:100px;
+      font-size: 25px;
+      font-weight: bold;
+    
+    
+}
+
+
+
+.report{
+    
+    font-size: 18px;
+
+    
+}
+
+.total_fawry{
+    
+    display: inline-block;
+    color: red;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+
+.btn{
+    
+    font-size: 20px;
+}
+
+

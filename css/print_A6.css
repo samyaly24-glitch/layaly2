@@ -1,0 +1,54 @@
+
+
+
+
+@page {
+    size: A6;
+    margin: 0;
+	width: 100%;
+    height: auto;
+	margin: 0; padding: 0px;
+	background: none;
+}
+@media print{
+   
+
+  
+    .back {
+        display: none;
+    }
+    
+    a {
+        
+        display: none;
+    }
+    
+    
+    
+body {
+	font-family: Georgia, serif;
+	background: none;
+	color: black;
+	font-weight:bold;
+	font-size: 25px;
+}
+
+#header, #menu-bar, #sidebar, h2#postcomment, form#commentform, #footer {
+	display: none;
+}
+.entry a:after {
+	content: " [" attr(href) "] ";
+}
+#printed-article {
+	border: 1px solid #666;
+	padding: 10px;
+}
+    
+ 
+    table {
+        
+        width: 80%;
+    }   
+    
+    
+    }
